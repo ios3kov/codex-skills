@@ -20,9 +20,9 @@
     "snapshot_remote_readback": "PASS: all 373 skill payload files read from a fresh GitHub fetch and SHA-256 matched"
   },
   "current_repository": {
-    "recorded_on": "2026-11-13",
+    "recorded_on": "2026-11-16",
     "payload_manifest": "manifest.json",
-    "payload_files": 949,
+    "payload_files": 950,
     "additional_payload_files_since_snapshot": [
       "plugins/product-intelligence/CHANGELOG.md",
       "plugins/product-intelligence/LICENSE",
@@ -462,6 +462,7 @@
       "skills/hyperframes/scripts/locate.mjs",
       "skills/hyperframes/scripts/plugin-cli.mjs",
       "skills/hyperframes/scripts/plugin-cli.test.mjs",
+      "skills/interface-craft/references/astryx.md",
       "skills/ios-simulator-skill/references/command-reference.md",
       "skills/ios-simulator-skill/references/troubleshooting.md",
       "skills/media-use/.gitignore",
@@ -603,10 +604,10 @@
     ],
     "modified_existing_payload_files_since_snapshot": 49,
     "outside_payload_manifest": "Root documentation, routing, repository scripts/tests, CI and repository records are tracked by Git separately.",
-    "local_installed_parity": "NOT VERIFIED for refreshed payload e260cea307e2688de9460a994256235152f3f42e2f8377d9e4bf11e563545cc8; historical records retain their original scope",
-    "cloud_parity": "NOT VERIFIED for refreshed payload e260cea307e2688de9460a994256235152f3f42e2f8377d9e4bf11e563545cc8; historical records retain their original scope",
+    "local_installed_parity": "NOT VERIFIED for refreshed payload 1f34ea78700840912681f29cab8ef36d2cce5808bd018cc5a9d9934d07917f8f; historical records retain their original scope",
+    "cloud_parity": "NOT VERIFIED for refreshed payload 1f34ea78700840912681f29cab8ef36d2cce5808bd018cc5a9d9934d07917f8f; historical records retain their original scope",
     "integrity_boundary": "Manifest hashes and Git readback validate recorded repository files, not installed or cloud copies.",
-    "payload_fingerprint": "e260cea307e2688de9460a994256235152f3f42e2f8377d9e4bf11e563545cc8",
+    "payload_fingerprint": "1f34ea78700840912681f29cab8ef36d2cce5808bd018cc5a9d9934d07917f8f",
     "removed_payload_files_since_snapshot": []
   },
   "migration_updated_on": "2026-11-01",
@@ -1090,5 +1091,21 @@
     "checks": "72 library tests; check_library; sync_references --check; update_library --check; git diff --check",
     "loader": "forceReload skills/list discovers motion-design 1.3.8 enabled, zero errors",
     "behavioral_ui_trial": "NOT RUN: instruction-only change; native UI was not implemented or tested"
+  },
+  "astryx_interface_sync_2026_11_16": {
+    "scope": "interface-craft only; Astryx reference and entrypoint link",
+    "executor_payload_parity": {
+      "status": "PASS",
+      "files": 34,
+      "method": "SHA-256 comparison of all interface-craft files against installed remote-skills checkout"
+    },
+    "cloud_readback": "PASS: cloud skills.read returned updated SKILL.md and references/astryx.md",
+    "user_mac_and_opencode": "NOT VERIFIED: user machine is not accessible from this executor",
+    "checks": [
+      "update_library.py --check: PASS",
+      "check_library.py: PASS",
+      "sync_references.py --check: PASS"
+    ],
+    "boundary": "No claim of fresh parity for other skills or user-machine installations. GitHub readback is verified after publishing."
   }
 }

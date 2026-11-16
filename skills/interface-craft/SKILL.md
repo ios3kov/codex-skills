@@ -28,6 +28,7 @@ Read only the relevant reference:
 - `brand-system` (when available) for a requested identity/logo task or faithful 2D/3D treatment; ordinary interface styling stays here.
 - [Reusable design workflows](references/design-workflows.md) for source-to-DESIGN.md extraction, durable project decisions, real-material page planning, isolated component-state previews, or shadcn-specific work. Read only the applicable section.
 - [Design system reuse](references/design-system-reuse.md) for existing tokens, recurring components, variants, and scoped consolidation.
+- [Astryx reference](references/astryx.md) when selecting a web component system or researching reusable interaction patterns; distinguish framework-independent guidance from React package adoption.
 - [Product UX review](references/product-ux-review.md) for task journeys, first value, discoverability, and recovery states.
 - [Typography](references/typography.md) for typeface selection/pairing, font loading/features, spacing, wrapping, figures and measured text rendering. Read it before choosing typefaces or when creating or refining prominent headings, introductory copy or text-heavy layouts; apply its optical and semantic review before declaring those surfaces complete.
 - [Editorial layout](references/editorial-layout.md) for image/text relationships, multi-page or screen sequences and visual reading rhythm; preserve the requested format's own production checks.

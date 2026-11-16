@@ -648,8 +648,8 @@
       "executable": false
     },
     "skills/interface-craft/SKILL.md": {
-      "sha256": "fdce9da449c50dbc211b37dcaff568ab262436ba01c730367639d7925e9506d9",
-      "bytes": 5532,
+      "sha256": "967d8bec91056d74ac995770621f78f380dcce1dea21235a8159fabae3a59d83",
+      "bytes": 5731,
       "executable": false
     },
     "skills/interface-craft/agents/openai.yaml": {
@@ -4960,6 +4960,11 @@
     "skills/media-use/assets/icon.svg": {
       "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
       "bytes": 1210,
+      "executable": false
+    },
+    "skills/interface-craft/references/astryx.md": {
+      "sha256": "9b414f0e23afb28764d9ed181cb8c8fc3c4bd74e446cc975e96263e3c99d60b2",
+      "bytes": 2641,
       "executable": false
     }
   },
