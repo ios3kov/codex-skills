@@ -41,3 +41,11 @@ Separate picture cut points from audio offsets. Check direction and velocity acr
 Retiming changes source-time sampling. Specify target duration, source range, speed curve, and landing frame before choosing an implementation. Check interpolation artifacts and audio treatment. Do not assume an AE time-remap expression or Remotion playback-rate prop supplies optical flow or pitch preservation.
 
 A reusable edit plan records shot ID, source in/out, composition start/end frames, audio boundaries, transition overlap, retime intent, and the event each cut serves. Avoid duplicating the authoritative asset or brief text.
+
+## Frame timing and effect transfer
+
+For frame-based editing at fractional rates, preserve integer frame positions and rational rates such as 30000/1001. For variable-rate sources, use source timestamps or document the conversion to a fixed-rate timeline. Check cut boundaries and audio sync after export. Choose tolerance from the delivery contract.
+
+When moving effects between editors or renderers, record effect order, parameter conversions and unsupported effects. Surface losses before acceptance. Compare a representative render from the destination with the intended result.
+
+Source inspiration: [CLI-Anything](https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/cli-anything-plugin/guides/timecode-precision.md) · [Effect translation](https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/cli-anything-plugin/guides/filter-translation.md).

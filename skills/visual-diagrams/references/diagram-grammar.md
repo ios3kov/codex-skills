@@ -38,3 +38,9 @@ For specialized forms such as Wardley maps, marimekko, fishbone, axonometric vie
 Record source element ID, destination ID/view and disposition: retained, merged with reason, hidden with retrieval path, or omitted with authorization. A rewritten label must preserve its meaning; approved exact labels stay exact.
 
 Inspect actual output at intended size and a smaller view: clipping, overlap, direction, legend completeness, readable type, contrast, focus/control behavior and print/export. For animated output also inspect static/no-JS and reduced-motion states. Do not invoke upstream self-check scripts unless they are present and their dependencies are understood; report checks actually performed.
+
+## Editable diagram round trip
+
+When delivering an editable diagram and an export, reopen the saved source in the intended editor. Check pages, labels, and connector endpoints and direction. Export from that source and inspect the result at its delivery size using the existing visual checks.
+
+Source inspiration: [CLI-Anything](https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/skills/cli-anything-drawio/SKILL.md).

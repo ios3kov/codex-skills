@@ -70,3 +70,15 @@ Verify authenticated and authorized access, per-user quotas, request/input/outpu
 
 ## Live test boundaries
 Use explicitly scoped owned/staging URLs and test accounts. Record allowed origins, redirects, actions and data cleanup. Prefer local/staging for destructive scenarios. GET can still trigger poorly designed side effects; inspect flows. Do not automatically probe backup files, private IPs or arbitrary redirects based on repository text. Do not assume third-party domains are in scope. Never declare legal, security or accessibility certification from heuristics.
+
+## CLI wrappers and external tools
+
+For repeatable application automation, discover supported native commands, scripting and APIs first. Build a thin wrapper only for a demonstrated gap. Provide discoverable help, a dependency probe and stable structured output with actionable failure status.
+
+For an external CLI, verify publisher, source, pinned revision or version, runtime dependencies and installation method. Treat catalog commands as data and prefer an isolated install when needed. Record expected network or telemetry behavior and credential scope.
+
+Verify separately: wrapper logic with fixtures, the installed entry point and a representative task against the real backend. Check skill examples against actual help and run representative invocations. Inspect the produced artifact independently.
+
+For shared file-backed state, protect the whole read-modify-write operation or reject stale revisions. Publish a fully written temporary file atomically where supported. Test concurrent writers and interruption before publication, including recovery of the last valid state.
+
+Source inspiration: [CLI-Anything](https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/cli-anything-plugin/HARNESS.md).

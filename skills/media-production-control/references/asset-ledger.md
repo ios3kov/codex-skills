@@ -42,3 +42,9 @@ Keep rights/consent status separate from visual QA and creative approval: verifi
 A derivative points to its parent's evidence and is checked for changed usage restrictions. Before handoff, flag material missing evidence for the intended distribution; a completed ledger does not authorize publication.
 
 [Source and MIT notice](setupkit-source.md).
+
+## Intermediate preview evidence
+
+For iterative previews, record the source identity or revision, command or recipe, renderer version and produced artifact. Mark temporary cameras, lights, proxies or omitted effects. Store the current preview pointer separately from the approved version. Keep a compact command-to-preview history when it helps compare or resume iterations. Verify the final output under its own delivery conditions.
+
+Source inspiration: [CLI-Anything](https://github.com/HKUDS/CLI-Anything/blob/34f519533bc175d2fe287ab8316b0dd99bb9cc43/docs/PREVIEW_PROTOCOL.md).
