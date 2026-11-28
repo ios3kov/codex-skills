@@ -20,7 +20,7 @@
     "snapshot_remote_readback": "PASS: all 373 skill payload files read from a fresh GitHub fetch and SHA-256 matched"
   },
   "current_repository": {
-    "recorded_on": "2026-11-24",
+    "recorded_on": "2026-11-28",
     "payload_manifest": "manifest.json",
     "payload_files": 950,
     "additional_payload_files_since_snapshot": [
@@ -602,12 +602,12 @@
       "skills/visual-diagrams/references/licenses/cathrynlavery--diagram-design--LICENSE",
       "skills/visual-diagrams/references/licenses/creative-source-notices.txt"
     ],
-    "modified_existing_payload_files_since_snapshot": 52,
+    "modified_existing_payload_files_since_snapshot": 54,
     "outside_payload_manifest": "Root documentation, routing, repository scripts/tests, CI and repository records are tracked by Git separately.",
-    "local_installed_parity": "NOT VERIFIED for refreshed payload afb4ce0c955075a70635a41c29388ad0e14dbf67aafe6117b289053af1e6f702; historical records retain their original scope",
-    "cloud_parity": "NOT VERIFIED for refreshed payload afb4ce0c955075a70635a41c29388ad0e14dbf67aafe6117b289053af1e6f702; historical records retain their original scope",
+    "local_installed_parity": "NOT VERIFIED for refreshed payload 4c6cb39deb46dd3c34443d513062bc0e9dfac27c412ae7657c9895ff7503cf87; historical records retain their original scope",
+    "cloud_parity": "NOT VERIFIED for refreshed payload 4c6cb39deb46dd3c34443d513062bc0e9dfac27c412ae7657c9895ff7503cf87; historical records retain their original scope",
     "integrity_boundary": "Manifest hashes and Git readback validate recorded repository files, not installed or cloud copies.",
-    "payload_fingerprint": "afb4ce0c955075a70635a41c29388ad0e14dbf67aafe6117b289053af1e6f702",
+    "payload_fingerprint": "4c6cb39deb46dd3c34443d513062bc0e9dfac27c412ae7657c9895ff7503cf87",
     "removed_payload_files_since_snapshot": []
   },
   "migration_updated_on": "2026-11-01",

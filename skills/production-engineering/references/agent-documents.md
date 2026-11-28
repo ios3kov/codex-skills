@@ -18,6 +18,8 @@ Keep definitions, exceptions, and constraints together so that following a step 
 
 Complete when a fresh agent can determine which path applies, what to do, and how to distinguish completed, failed, and blocked work.
 
+When skill copies disagree, identify the path and version actually resolved by each host and compare that loaded copy with the canonical revision. Use supported read-only discovery or provenance commands when available. If the host cannot report what it loaded, record the limit and distinguish file presence from confirmed loading.
+
 ## Remove maintenance noise
 
 Use the live project configuration for cheap facts such as script names and directory layouts. Keep documentation for the non-obvious convention, rationale, or hazard; if a cached command is necessary, name its authority and verify it during the change.
